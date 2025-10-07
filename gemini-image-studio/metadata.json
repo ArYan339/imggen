@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Image Studio",
+  "description": "An advanced image generation and editing application powered by the Gemini API. Use descriptive prompts to create new images or upload your own to transform them with AI.",
+  "requestFramePermissions": []
+}
